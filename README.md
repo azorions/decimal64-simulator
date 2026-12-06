@@ -8,7 +8,7 @@ IEEE 754 decimal64 (DPD) simulator.
 
 Live: https://azorions.github.io/decimal64-simulator/
 
-Video: _coming soon_
+Video: https://youtu.be/Ni9RdUPsLvQ
 
 ![Converter tab](screenshots/overview.png)
 
